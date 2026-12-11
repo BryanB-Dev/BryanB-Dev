@@ -1,0 +1,30 @@
+{
+  "start": "2026-12-11",
+  "updated": "2026-12-11",
+  "language": "JavaScript",
+  "user": "BryanB-Dev",
+  "generation": 1,
+  "name": "Pickle",
+  "shiny": false,
+  "born": "2026-12-11",
+  "ageDays": 0,
+  "xp": 8,
+  "stage": "fry",
+  "stageLabel": "Fry",
+  "nextStage": {
+    "id": "juvenile",
+    "label": "Juvenile",
+    "xp": 60
+  },
+  "progress": 0.08771929824561403,
+  "hunger": 0,
+  "starveDays": 14,
+  "lastFed": "2026-12-11",
+  "recent": 8,
+  "alive": true,
+  "died": null,
+  "daysDead": 0,
+  "fullness": 5,
+  "mood": "happy",
+  "graveyard": []
+}
