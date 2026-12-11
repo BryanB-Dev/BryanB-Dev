@@ -8,7 +8,7 @@
 </picture>
 </a>
 
-<sub><code>[bryanos]</code> &nbsp;<a href="#about"><code>1:about</code></a> <a href="#stack"><code>2:stack</code></a> <a href="#projects"><code>3:projects</code></a> <a href="#journey"><code>4:journey</code></a> <a href="#stats"><code>5:stats</code></a> <a href="#contact"><code>6:contact</code></a> &nbsp;<a href="https://bryanb-dev.vercel.app/#shell"><code>7:shell ↗</code></a></sub>
+<sub><code>[bryanos]</code> &nbsp;<a href="#about"><code>1:about</code></a> <a href="#stack"><code>2:stack</code></a> <a href="#projects"><code>3:projects</code></a> <a href="#stats"><code>4:stats</code></a> <a href="#pet"><code>5:pet</code></a> <a href="#contact"><code>6:contact</code></a> &nbsp;<a href="https://bryanb-dev.vercel.app/#shell"><code>7:shell ↗</code></a></sub>
 
 </div>
 
@@ -16,25 +16,8 @@
 
 ```console
 guest@bryanos:~$ cat about.md
-I'm Bryan, a full-stack JavaScript / TypeScript developer. I build web apps end to
-end: interface, API, database and deployment, mostly with Next.js and Node.js.
-
-I wrote my first web page in HTML and CSS in 2018, and my first Discord bots in 2020.
-I have not stopped building since.
-
-I add AI where it brings real value: a coach that chats with you, tasks generated with
-RAG, photos that an LLM can read. I graduated from the OpenClassrooms Web Developer
-program, and I am now in its AI Developer program (French Bac+3/4), where I also learn
-SQL, data analysis and machine learning in Python.
-
-I like typed code, accessible components and tools that make everyday life a bit
-easier, like the family app I self-host on my NAS.
-
-guest@bryanos:~$ cat now.md
-learning:   OpenClassrooms AI Developer, Bac+3/4 (in progress)
-building:   Home, a self-hosted family app (Next.js 16, SQLite, Claude API)
-shipping:   Next.js apps with AI features
-off screen: video games, movies and music
+Full-stack JS / TS developer: I build Next.js apps end to end, with AI where it helps.
+Now: OpenClassrooms AI Developer (Bac+3/4) · building Home, a self-hosted family app.
 ```
 
 ## `~/stack`
@@ -71,7 +54,7 @@ guest@bryanos:~$ tree ~/stack
 guest@bryanos:~$ ls -la ~/projects     # click a folder to open it
 ```
 
-<details open>
+<details>
 <summary><code>📂 ~/projects/ai-developer/</code> &nbsp;OpenClassrooms AI Developer · Bac+3/4 · 2025 → now, in progress · 10 files</summary>
 <br/>
 
@@ -201,21 +184,6 @@ guest@bryanos:~$ ls -la ~/projects     # click a folder to open it
 
 <sub><code>-rw-r--r--</code> public repo · <code>-rw-------</code> private repo · <code>-rw-r-----</code> course project, not published (notebooks, reports) · every project has its README on the <a href="https://bryanb-dev.vercel.app/#projects">portfolio</a></sub>
 
-## `~/journey`
-
-```console
-guest@bryanos:~$ git log --graph --oneline ~/journey
-*   4f2a9c1 (HEAD -> main) today · Full-stack JS / TS developer, with AI inside
-*   7be21d0 (ai-developer) 2025 → now · OpenClassrooms · AI Developer (in progress)
-| * e5b07f1 (side-projects) 2024 → now · Side projects: data tools, a family app, my bots rewritten
-* | 3c9d2aa (tag: web-developer) 2023 – 2024 · OpenClassrooms · Web Developer (graduated)
-* | 91ad2b4 2022 – 2023 · BTS SIO, SLAM option (first year)
-* | 0c0ffee 2022 · Baccalauréat STI2D, SIN (digital systems)
-| * b07d15c (tag: first-bot) 2020 – 2021 · My first Discord bots
-|/
-*   2018c55 (root) 2018 · Hello, world: my first web page
-```
-
 ## `~/stats`
 
 <p align="center">
@@ -265,7 +233,7 @@ guest@bryanos:~$ ./contact --open
 <br/>
 
 ```console
-.  ..  .secret  about.md  now.md  projects/  stack/  journey/
+.  ..  .secret  about.md  pet/  projects/  stack/
 
 guest@bryanos:~$ cat .secret
 You found the hidden file. Real devs always run ls -a.
