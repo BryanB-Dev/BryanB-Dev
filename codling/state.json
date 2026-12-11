@@ -9,7 +9,7 @@
   "dna": {
     "pattern": "plain",
     "fins": "classic",
-    "eyes": "lashes",
+    "eyes": "sleepy",
     "mouth": "smile",
     "accent": 2,
     "rarity": "common"
@@ -17,7 +17,7 @@
   "shiny": false,
   "born": "2026-12-11",
   "ageDays": 0,
-  "xp": 18,
+  "xp": 19,
   "stage": "fry",
   "stageLabel": "Fry",
   "nextStage": {
@@ -25,11 +25,11 @@
     "label": "Juvenile",
     "xp": 60
   },
-  "progress": 0.2631578947368421,
+  "progress": 0.2807017543859649,
   "hunger": 0,
   "starveDays": 14,
   "lastFed": "2026-12-11",
-  "recent": 18,
+  "recent": 19,
   "alive": true,
   "died": null,
   "daysDead": 0,
