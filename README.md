@@ -236,6 +236,17 @@ guest@bryanos:~$ git log --graph --oneline ~/journey
 </picture>
 </p>
 
+## `~/pet`
+
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./codling/codling-dark.svg" />
+  <img src="./codling/codling.svg" alt="My codling, a pixel fish that eats my contributions" />
+</picture>
+</p>
+
+<p align="center"><sub>it eats my commits · <a href="https://github.com/BryanB-Dev/codling">adopt your own codling</a></sub></p>
+
 ## `~/contact`
 
 ```console
