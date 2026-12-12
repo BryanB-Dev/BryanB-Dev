@@ -1,8 +1,11 @@
 {
   "start": "2026-12-11",
   "names": {},
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "language": "JavaScript",
+  "color": "#f1e05a",
+  "hemisphere": "north",
+  "seasons": true,
   "user": "BryanB-Dev",
   "generation": 1,
   "name": "Pickle",
@@ -16,8 +19,8 @@
   },
   "shiny": false,
   "born": "2026-12-11",
-  "ageDays": 0,
-  "xp": 19,
+  "ageDays": 1,
+  "xp": 34,
   "stage": "fry",
   "stageLabel": "Fry",
   "nextStage": {
@@ -25,15 +28,15 @@
     "label": "Juvenile",
     "xp": 60
   },
-  "progress": 0.2807017543859649,
+  "progress": 0.543859649122807,
   "hunger": 0,
   "starveDays": 14,
-  "lastFed": "2026-12-11",
-  "recent": 19,
+  "lastFed": "2026-12-12",
+  "recent": 34,
   "alive": true,
   "died": null,
   "daysDead": 0,
   "fullness": 5,
-  "mood": "happy",
+  "mood": "thriving",
   "graveyard": []
 }
