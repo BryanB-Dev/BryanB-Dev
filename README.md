@@ -17,7 +17,7 @@
 ```console
 guest@bryanos:~$ cat about.md
 Full-stack JS / TS developer: I build Next.js apps end to end, with AI where it helps.
-Now: OpenClassrooms AI Developer (Bac+3/4) · building Home, a self-hosted family app.
+Now: OpenClassrooms AI Developer (Bac+3/4)
 ```
 
 ## `~/stack`
