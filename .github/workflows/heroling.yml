@@ -16,4 +16,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: BryanB-Dev/heroling@main
+      # heroling is still private: fetch it with a read-only token, then run it.
+      - uses: actions/checkout@v4
+        with:
+          repository: BryanB-Dev/heroling
+          token: ${{ secrets.HEROLING_TOKEN }}
+          path: .heroling-src
+          persist-credentials: false
+      - uses: ./.heroling-src
