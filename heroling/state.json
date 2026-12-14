@@ -9,7 +9,7 @@
   "className": "Verdant Bard",
   "language": "JavaScript",
   "level": 18,
-  "xp": 9020,
+  "xp": 9032,
   "tier": "iron",
   "stats": {
     "str": 30,
@@ -28,12 +28,6 @@
   ],
   "inventory": [
     {
-      "repo": "BryanB-Dev",
-      "stars": 3,
-      "rarity": "common",
-      "type": "shortsword"
-    },
-    {
       "repo": "ArchiWebos",
       "stars": 1,
       "rarity": "common",
@@ -44,6 +38,12 @@
       "stars": 1,
       "rarity": "common",
       "type": "wand"
+    },
+    {
+      "repo": "codling",
+      "stars": 1,
+      "rarity": "common",
+      "type": "lute"
     }
   ]
 }
