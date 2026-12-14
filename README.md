@@ -204,7 +204,7 @@ guest@bryanos:~$ ls -la ~/projects     # click a folder to open it
 </picture>
 </p>
 
-## `~/pet`
+## `~/pets`
 
 <p align="center">
   <picture>
