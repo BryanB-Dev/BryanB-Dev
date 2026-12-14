@@ -215,6 +215,15 @@ guest@bryanos:~$ ls -la ~/projects     # click a folder to open it
 
 <p align="center"><sub>it eats my commits · <a href="https://github.com/BryanB-Dev/codling">adopt your own codling</a></sub></p>
 
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./heroling/hero-dark.svg" />
+  <img src="./heroling/hero.svg" alt="My heroling: a pixel RPG hero with a class, stats and loot built from my GitHub activity" />
+</picture>
+</p>
+
+<p align="center"><sub>my GitHub activity, as an RPG hero · it levels up with every contribution</sub></p>
+
 ## `~/contact`
 
 ```console
