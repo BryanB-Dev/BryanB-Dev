@@ -1,44 +1,32 @@
 {
   "version": 1,
   "user": "BryanB-Dev",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "name": "BryanB-Dev",
   "title": "founder",
   "locale": "en",
   "class": "druid-bard",
   "className": "Verdant Bard",
   "language": "JavaScript",
-  "level": 18,
-  "xp": 9032,
+  "level": 20,
+  "xp": 11599,
   "tier": "iron",
   "stats": {
-    "str": 30,
+    "str": 33,
     "wis": 1,
-    "cha": 14,
-    "end": 18,
+    "cha": 8,
+    "end": 39,
     "int": 11,
-    "agi": 30
+    "agi": 27
   },
-  "power": 104,
-  "state": "frenzy",
+  "power": 119,
+  "state": "onfire",
   "variant": null,
   "achievements": [
     "first-steps",
     "founder"
   ],
   "inventory": [
-    {
-      "repo": "ArchiWebos",
-      "stars": 1,
-      "rarity": "common",
-      "type": "lute"
-    },
-    {
-      "repo": "Booki",
-      "stars": 1,
-      "rarity": "common",
-      "type": "wand"
-    },
     {
       "repo": "codling",
       "stars": 1,
