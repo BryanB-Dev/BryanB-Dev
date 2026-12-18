@@ -1,7 +1,7 @@
 {
   "version": 1,
   "user": "BryanB-Dev",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "name": "BryanB-Dev",
   "title": "founder",
   "locale": "en",
@@ -12,14 +12,14 @@
   "xp": 11627,
   "tier": "iron",
   "stats": {
-    "str": 33,
+    "str": 31,
     "wis": 1,
     "cha": 8,
     "end": 39,
     "int": 11,
     "agi": 27
   },
-  "power": 119,
+  "power": 117,
   "state": "frenzy",
   "variant": null,
   "achievements": [

@@ -28,8 +28,8 @@
 <text x="180" y="77" font-size="12" fill="#59636e"><tspan font-style="italic">Founder</tspan> · the Unbroken</text>
 <text x="180" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#59636e">STR</text>
 <rect x="212" y="96" width="224" height="9" rx="2" fill="#eaeef2"/>
-<rect x="212" y="96" width="74.7" height="9" rx="2" fill="#f85149"/>
-<text x="464" y="105" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#1f2328">33</text>
+<rect x="212" y="96" width="70.1" height="9" rx="2" fill="#f85149"/>
+<text x="464" y="105" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#1f2328">31</text>
 <text x="180" y="121" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#59636e">WIS</text>
 <rect x="212" y="113" width="224" height="9" rx="2" fill="#eaeef2"/>
 <rect x="212" y="113" width="3.0" height="9" rx="2" fill="#a371f7"/>
@@ -55,7 +55,7 @@
 <rect x="212" y="200" width="171.7" height="6" rx="3" fill="#e3b341"/>
 <text x="464" y="220" text-anchor="end" font-size="10" fill="#59636e">11,627 / 12,000 XP</text>
 <g transform="translate(18 172)"><rect x="4" y="0" width="4" height="2" fill="#e3b341"/><rect x="2" y="2" width="4" height="2" fill="#e3b341"/><rect x="0" y="4" width="8" height="2" fill="#e3b341"/><rect x="2" y="6" width="4" height="2" fill="#e3b341"/><rect x="0" y="8" width="4" height="2" fill="#e3b341"/></g><text x="34" y="181" font-size="12" font-weight="700" fill="#e3b341">Frenzy</text>
-<text x="18" y="200" font-size="11" fill="#59636e">Power 119</text>
+<text x="18" y="200" font-size="11" fill="#59636e">Power 117</text>
 <text x="18" y="216" font-size="11" fill="#59636e">2/18 achievements</text>
 <rect x="16" y="232" width="144" height="52" rx="6" fill="#f6f7f7" stroke="#8c959f" stroke-width="1.5"/>
 <g transform="translate(21 245)"><rect x="18" y="0" width="6" height="3" fill="#1b1f24"/><rect x="15" y="3" width="3" height="3" fill="#1b1f24"/><rect x="18" y="3" width="3" height="3" fill="#9a6434"/><rect x="21" y="3" width="3" height="3" fill="#1b1f24"/><rect x="12" y="6" width="3" height="3" fill="#1b1f24"/><rect x="15" y="6" width="3" height="3" fill="#9a6434"/><rect x="18" y="6" width="3" height="3" fill="#1b1f24"/><rect x="9" y="9" width="3" height="3" fill="#1b1f24"/><rect x="12" y="9" width="3" height="3" fill="#9a6434"/><rect x="15" y="9" width="3" height="3" fill="#1b1f24"/><rect x="3" y="12" width="6" height="3" fill="#1b1f24"/><rect x="9" y="12" width="3" height="3" fill="#9a6434"/><rect x="12" y="12" width="6" height="3" fill="#1b1f24"/><rect x="0" y="15" width="3" height="3" fill="#1b1f24"/><rect x="3" y="15" width="15" height="3" fill="#9a6434"/><rect x="18" y="15" width="3" height="3" fill="#1b1f24"/><rect x="0" y="18" width="3" height="3" fill="#1b1f24"/><rect x="3" y="18" width="6" height="3" fill="#9a6434"/><rect x="9" y="18" width="3" height="3" fill="#1b1f24"/><rect x="12" y="18" width="6" height="3" fill="#9a6434"/><rect x="18" y="18" width="3" height="3" fill="#1b1f24"/><rect x="0" y="21" width="3" height="3" fill="#1b1f24"/><rect x="3" y="21" width="15" height="3" fill="#9a6434"/><rect x="18" y="21" width="3" height="3" fill="#1b1f24"/><rect x="3" y="24" width="15" height="3" fill="#1b1f24"/></g>
