@@ -1,7 +1,7 @@
 {
   "version": 1,
   "user": "BryanB-Dev",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "name": "BryanB-Dev",
   "title": "founder",
   "locale": "en",
@@ -20,7 +20,7 @@
     "agi": 27
   },
   "power": 117,
-  "state": "frenzy",
+  "state": "ready",
   "variant": null,
   "achievements": [
     "first-steps",
