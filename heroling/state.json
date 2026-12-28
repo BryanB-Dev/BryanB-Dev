@@ -1,7 +1,7 @@
 {
   "version": 1,
   "user": "BryanB-Dev",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "name": "BryanB-Dev",
   "title": "founder",
   "locale": "en",
@@ -14,12 +14,12 @@
   "stats": {
     "str": 31,
     "wis": 1,
-    "cha": 8,
+    "cha": 9,
     "end": 46,
     "int": 11,
     "agi": 27
   },
-  "power": 124,
+  "power": 125,
   "state": "ready",
   "variant": null,
   "achievements": [
@@ -29,7 +29,7 @@
   "inventory": [
     {
       "repo": "codling",
-      "stars": 1,
+      "stars": 2,
       "rarity": "common",
       "type": "lute"
     }
