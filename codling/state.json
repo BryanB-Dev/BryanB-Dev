@@ -1,7 +1,7 @@
 {
   "start": "2026-12-11",
   "names": {},
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "language": "JavaScript",
   "color": "#f1e05a",
   "hemisphere": "north",
@@ -19,8 +19,8 @@
   },
   "shiny": false,
   "born": "2026-12-11",
-  "ageDays": 20,
-  "xp": 186,
+  "ageDays": 21,
+  "xp": 195,
   "stage": "juvenile",
   "stageLabel": "Juvenile",
   "nextStage": {
@@ -28,15 +28,15 @@
     "label": "Adult",
     "xp": 300
   },
-  "progress": 0.525,
-  "hunger": 7,
+  "progress": 0.5625,
+  "hunger": 0,
   "starveDays": 14,
-  "lastFed": "2026-12-23",
-  "recent": 0,
+  "lastFed": "2027-01-01",
+  "recent": 9,
   "alive": true,
   "died": null,
   "daysDead": 0,
-  "fullness": 3,
-  "mood": "hungry",
+  "fullness": 5,
+  "mood": "happy",
   "graveyard": []
 }
