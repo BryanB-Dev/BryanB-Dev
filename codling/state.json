@@ -20,7 +20,7 @@
   "shiny": false,
   "born": "2026-12-11",
   "ageDays": 21,
-  "xp": 195,
+  "xp": 196,
   "stage": "juvenile",
   "stageLabel": "Juvenile",
   "nextStage": {
@@ -28,11 +28,11 @@
     "label": "Adult",
     "xp": 300
   },
-  "progress": 0.5625,
+  "progress": 0.5666666666666667,
   "hunger": 0,
   "starveDays": 14,
   "lastFed": "2027-01-01",
-  "recent": 9,
+  "recent": 10,
   "alive": true,
   "died": null,
   "daysDead": 0,
