@@ -1,26 +1,26 @@
 {
   "version": 1,
   "user": "BryanB-Dev",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "name": "BryanB-Dev",
   "title": "founder",
   "locale": "en",
   "class": "druid-bard",
   "className": "Verdant Bard",
   "language": "JavaScript",
-  "level": 20,
-  "xp": 11948,
+  "level": 21,
+  "xp": 12011,
   "tier": "iron",
   "stats": {
     "str": 31,
     "wis": 1,
-    "cha": 9,
+    "cha": 11,
     "end": 46,
     "int": 11,
     "agi": 27
   },
-  "power": 125,
-  "state": "resting",
+  "power": 127,
+  "state": "ready",
   "variant": null,
   "achievements": [
     "first-steps",
@@ -29,7 +29,7 @@
   "inventory": [
     {
       "repo": "codling",
-      "stars": 2,
+      "stars": 3,
       "rarity": "common",
       "type": "lute"
     }
